@@ -1,7 +1,5 @@
 # Semaphore Authentication Spec
 
-[TOC]
-
 ## Semaphore Authentication V1
 
 TODO: Come up with a better name
