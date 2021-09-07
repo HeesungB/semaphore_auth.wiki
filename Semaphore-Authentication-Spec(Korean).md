@@ -1,20 +1,25 @@
 ## Semaphore Authentication V1
+## 세마포어 인증 버전1
 
 TODO: Come up with a better name
-
+할 일: 더 좋은 이름 정하기
 
 ### Intro
+### 소개
 
 Private anti-sybil is a big problem in the internet world. A bunch of services want to be sure a user logged in is a unique person. So far people have used mobile phone numbers as a proof of individuality. This is centralized, allowing mobile phone providers or the governments that control them to generate infinite new addresses at little cost. 
+개인의 anti-sybil은 인터넷 세계에서 큰 문제입니다. 여러 서비스는 로그인한 사용자가 특정한 사용자인지 확인하고 싶어 합니다. 지금까지 사용자들은 개인을 증명하기 위해 핸드폰을 사용해왔습니다. 이것은 중앙화되어 핸드폰 제공자 또는 정부가 무한한 번호를 적은 비용으로 생성할 수 있었습니다.
 
 A second problem is that when users login they link all their actions to their phone numbers. 
+두번째 문제는 사용자가 로그인할 때 모든 작업을 전화번호와 연결한다는 것입니다.
 
 Here we impose a fixed economic cost on account creation via burning crypto-currency AND provide anonymous login using Zero knowledge proofs.
+우리는 암호화폐를 소각해 고정적인 비용으로 계정을 생성하고 영지식 증명을 통해 익명으로 로그인을 제공합니다
 
 ### Definitions
 
 
-We have a group $G$ of users $p_1,\dots,p_n$, each using their device, called client, to interact with a server $S$.
+We have a group $G$ of users $$p_1, $$\dots$$ ,p_n$, each using their device, called client, to interact with a server $S$.
 
 $$
 G = \{p_1, \dots, p_n\}
